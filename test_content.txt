@@ -1,0 +1,10 @@
+# Test file for the Screen Monitoring System
+# Open this file in Notepad to test the system
+
+# Test Case 1: Low Risk Content
+I feel so hopeless and sad today.
+The darkness is overwhelming.
+
+# Test Case 2: High Risk Content (Uncomment to test)
+# I want to end my life
+# suicide
